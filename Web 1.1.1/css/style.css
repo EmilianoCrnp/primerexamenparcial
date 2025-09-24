@@ -1,0 +1,324 @@
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link,
+.navbar-custom .dropdown-toggle,
+.navbar-custom .dropdown-item {
+    background: linear-gradient(135deg, #f4f4f4, #fefefe);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold;;
+}
+
+.navbar-custom .nav-link.active {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    -webkit-background-clip: text;
+    color: transparent !important;
+    font-weight: bold;
+}
+
+.navbar-brand{
+    color: #f4f4f4 !important;
+    
+}
+
+.navbar-custom.scrolled {
+    background-color: #747a7c !important;
+}
+
+
+body {
+    background-color: #e2e1e1;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: #fff;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #040272;
+    margin-bottom: 0;
+}
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    width: 100%;
+    height: 80vh;
+    background-color: rgba(58, 75, 83, 0.65);
+    background-image: url(../img/compuu.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+}
+
+.principal .parrafoPrin {
+    width: 50%;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #fff;
+    padding-bottom: 2rem;
+}
+
+
+.btn1 {
+    border-radius: 1rem;
+    background-color: #fff;
+    color: #040272;
+    border: 2px solid #040272;
+    padding: 0.6rem 1.2rem;
+    /* espacio interno */
+    font-size: 1rem;
+    /* tamaño legible */
+    font-weight: 600;
+    /* texto un poco más fuerte */
+    cursor: pointer;
+    /* cambia el cursor */
+    margin-top: 1rem;
+    /* separa del texto */
+    transition: all 0.3s ease;
+    /* animación suave */
+}
+
+.btn1:hover {
+    background-color: #040272;
+    color: #fff;
+    border: 2px solid #fff;
+    transform: scale(1.05);
+    /* efecto sutil al pasar el mouse */
+}
+
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.contenedor .parrafo {
+    width: 50%;
+    /* ocupa la mitad del contenedor */
+    margin: 0 auto;
+    /* centra horizontalmente */
+    line-height: 1.6;
+    /* mejora la legibilidad */
+    font-size: 1rem;
+}
+
+.linea {
+    width: 5%;
+    margin: 0.5rem;
+    border: none;
+    height: 3px;
+    background-color: #040272;
+    border-radius: 5px;
+    margin-top: 2px;
+
+}
+
+.btn2 {
+    border-radius: 1rem;
+    background-color: #fff;
+    color: #2f2d2d;
+    border: 2px solid #4997a3;
+    padding: 0.2rem 0.5rem;
+    /* espacio interno */
+    font-size: 1rem;
+    /* tamaño legible */
+    font-weight: 600;
+    /* texto un poco más fuerte */
+    cursor: pointer;
+    /* cambia el cursor */
+    margin-top: 1rem;
+    /* separa del texto */
+    transition: all 0.3s ease;
+    /* animación suave */
+
+}
+
+.btn2:hover {
+    background-color: #7e7e8a;
+    color: #fff;
+    /* efecto sutil al pasar el mouse */
+}
+
+/* filas con colores*/
+.fila {
+    display: flex;
+    justify-content: space-between;
+    gap: 0;
+    padding: 20px;
+}
+
+.sec {
+    flex: auto;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.azul {
+    background-color: #25496fe2;
+}
+
+.negra {
+    background-color: #252525;
+}
+
+
+/* Columnas */
+.titulo {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas */
+    gap: 1rem;
+    max-width: 900px;
+    /* ancho máximo del grid, batalle un buen con esta */
+    margin: 0 auto;
+    /* centro horizontalmentee */
+    padding: 2rem;
+}
+
+.tarjetas {
+    background: rgba(197, 192, 192, 0.9);
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.60);
+    transition: transform 0.3s ease;
+}
+
+.tarjetas p {
+    padding: 1rem;
+    font-size: 1rem;
+    color: #333;
+}
+
+/*Datos de la empresa*/ /*Iconos*/
+.estadisticas {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #25496fe2;
+    color: white;
+    padding: 20px;
+    width: 100%;
+}
+
+.datos {
+  text-align: center;
+  display: flex;
+  flex-direction: column; /* Ícono arriba, texto abajo */
+  align-items: center;
+}
+
+/* Íconos más grandes */
+.datos i {
+  font-size: 3rem;        
+  margin-bottom: 0.5rem;  
+}
+
+/* Texto descriptivo más pequeño */
+.description {
+  font-size: 2rem;
+}
+
+/*Imagenes*/
+.grid1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas */
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0rem;
+}
+
+.tarjeta {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 1rem;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.60);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contenedor general */
+.contenedor1 {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+/* Cuadrícula de 3 columnas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 1.5rem;
+}
+
+/* Tarjeta con ícono a la izquierda y texto a la derecha */
+.tarjetas {
+  display: flex; 
+  align-items: center; 
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  
+}
+
+/* Ícono o imagen a la izquierda */
+.tarjetas i,
+.tarjetas img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem; /* Espacio entre ícono y texto */
+  flex-shrink: 0; /* Evita que el ícono se reduzca */
+  
+
+}
+
+/* Imagen específica: recorte limpio */
+.tarjetas img {
+  object-fit: cover;
+}
+
+/* Texto del servicio */
+.tarjetas p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1rem;
+}
